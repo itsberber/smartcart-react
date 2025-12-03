@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smartcart-react/static/css/main.e135cbd2.css",
+    "main.js": "/smartcart-react/static/js/main.c22eea6b.js",
+    "index.html": "/smartcart-react/index.html",
+    "main.e135cbd2.css.map": "/smartcart-react/static/css/main.e135cbd2.css.map",
+    "main.c22eea6b.js.map": "/smartcart-react/static/js/main.c22eea6b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e135cbd2.css",
+    "static/js/main.c22eea6b.js"
+  ]
+}
